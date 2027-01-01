@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05060c">
+  <meta name="description" content="AN COOL’s Atari ST pixel demos: 7,280 dots, three records on one disk in RECORD 1.1, and THE CLOUD with 100,000 dots on screen.">
+  <title>Pixel record — Atari ST Records 2026</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2305060c'/%3E%3Cpath d='M16 5v22M11 5q0 17-8 21M21 5q0 17 8 21' fill='none' stroke='%23f4f4ff' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=three-demos">
+  <script defer src="scene.js"></script>
+</head>
+<body class="pixels" id="top">
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Atari ST Records home"><svg class="fuji" viewBox="0 0 42 38" fill="currentColor" aria-hidden="true"><path d="M18 1h6v36h-6zM10 1h6v9C16 26 11 34 1 37v-7c7-4 9-10 9-20zM32 1h-6v9c0 16 5 24 15 27v-7c-7-4-9-10-9-20z"/></svg><strong>AN COOL</strong> <span>The Carebears</span></a>
+    <nav aria-label="Site">
+      <a href="./">← All records</a>
+      <button class="motion" type="button" aria-label="Pause animation" hidden>
+        <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path class="pause" d="M5 4h3.5v12H5zM11.5 4H15v12h-3.5z"/><path class="play" d="M5 3l12 7-12 7z"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main>
+    <div class="mast">
+      <div class="art" aria-hidden="true"><canvas></canvas></div>
+      <div class="page">
+        <div class="eyebrow">December 2026 &nbsp;/&nbsp; Sin dots</div>
+        <h1>Pixel record</h1>
+        <nav class="quick" aria-label="Pixel demos and story">
+          <a class="watch" href="#record">Watch RECORD ↓</a>
+          <a href="#dots7280">7,280 dots ↓</a>
+          <a href="#cloud">The endgame ↓</a>
+          <a href="#battle">Read the battle ↓</a>
+        </nav>
+      </div>
+    </div>
+    <div class="paper" id="battle">
+      <article class="page battle" aria-label="The sin-dot battle">
+        <header class="chapter">
+          <h2>We were looking for sprites.</h2>
+          <div class="prose">
+            <p>We were digging through the <a href="sprites.html">Atari ST sprite record</a> when, quite by chance, we stumbled on Leonard’s Amiga demo, <a href="https://www.pouet.net/prod.php?which=104190">Chip&amp;Dots</a>. Then the dots faded in. <a href="https://arnaud-carre.github.io/2026-05-15-ym-fast-emu/">7,210 sin dots with Atari music</a> on an Amiga 500. Lovely. Now, what could we do on the machine the music came from?</p>
+            <p>We already had the test rig set up for the sprite demo. This time we gave ourselves one rule: every dot had to move in both X and Y.</p>
+          </div>
+        </header>
+        <section class="chapter with-media" id="dots7280" aria-labelledby="title7280">
+          <div id="demos">
+            <div class="byline">AN COOL &nbsp;/&nbsp; First release</div>
+            <h2 id="title7280">7,280 dots</h2>
+            <div class="prose">
+              <p>7,280 individual dots. Music on. Scroller running. Fifty frames a second on a 512K ST.</p>
+              <p><a href="https://www.pouet.net/prod.php?which=107689">7280 dots per frame on Pouët ↗</a></p>
+            </div>
+            <a class="download" href="assets/pixels/7280dots.st" download aria-label="Download .st disk for 7,280 dots">Download .st disk <span aria-hidden="true">↓</span></a>
+            <p class="disk-note">720 KiB boot disk · Colour monitor</p>
+          </div>
+          <figure>
+            <video controls playsinline preload="none" width="832" height="552" poster="assets/pixels/7280dots.webp" src="assets/pixels/7280dots.mp4" aria-label="7,280 individual dots with the rainbow scroller"></video>
+            <figcaption><a href="assets/pixels/7280dots.png" aria-label="Full screenshot of 7,280 dots">Full screenshot ↗</a><a href="https://github.com/andersc/atari_st_records_2026/releases/download/pixel-demos-2026/7280dots.mp4" download aria-label="Download original 7,280 dots MP4">Original MP4 · 94.3 MiB ↓</a></figcaption>
+          </figure>
+        </section>
+        <section class="chapter">
+          <div><div class="byline">HEMOROIDS</div><h2>We did it</h2></div>
+          <div class="prose">
+            <h3>The race was on</h3>
+            <p>Ayoros of Hemoroids was chasing dots too. <em>(I think he took a peek at our release… not pointing any fingers&nbsp;:-)&nbsp;)</em></p>
+            <p>We watched the count go from 7,560 to 8,064 on one bitplane. Then they managed 7,580 on two bitplanes. That second bitplane gives you more colours, but the ST still has the same 20 milliseconds to draw the frame.</p>
+            <a href="https://www.pouet.net/prod.php?which=107688">Pouët · We did it ↗</a>
+          </div>
+        </section>
+        <section class="chapter">
+          <div><div class="byline">HEMOROIDS</div><h2>We did it again</h2></div>
+          <div class="prose">
+            <h3>When is a dot four dots?</h3>
+            <p>25,760. Hang on. That’s 6,440 groups of four. So we started counting grouped dots separately.</p>
+            <p>Then p01 pointed out in the Pouët comments that his <em>ELLIPSIS</em> was doing 8,820–8,850 <em>individual</em> dots on one bitplane. Now we had three scores to beat.</p>
+            <a href="https://www.pouet.net/prod.php?which=107696">Pouët · We did it again ↗</a>
+          </div>
+        </section>
+      </article>
+    </div>
+    <section id="record" class="page results" aria-labelledby="score-title">
+      <div class="eyebrow">The Carebears &nbsp;/&nbsp; Version 1.1</div>
+      <h2 id="score-title">RECORD</h2>
+      <div class="record-show">
+        <div>
+          <h3>Three for three.</h3>
+          <p>Which record did we want? All three, of course! 😄 We beat all three on the same 512K ST and put them on one disk.</p>
+          <a class="download" href="assets/pixels/record.st" download aria-label="Download .st disk for RECORD 1.1">Download .st disk <span aria-hidden="true">↓</span></a>
+          <p class="note">720 KiB · Colour monitor · Leave the disk in for the titles. Press Space to skip either of the first two dot screens.</p>
+        </div>
+        <figure>
+          <video controls playsinline preload="none" width="832" height="552" poster="assets/pixels/record.webp" src="assets/pixels/record.mp4" aria-label="RECORD 1.1: all three dot screens with music by Mad Max"></video>
+          <figcaption><a href="assets/pixels/record.png" aria-label="Full screenshot of RECORD">Full screenshot ↗</a><a href="https://github.com/andersc/atari_st_records_2026/releases/download/pixel-demos-2026/record.mp4" download aria-label="Download original RECORD MP4">Original MP4 · 146.7 MiB ↓</a></figcaption>
+        </figure>
+      </div>
+      <table>
+        <caption>Dots per frame at 50 FPS</caption>
+        <thead><tr><th scope="col">Event</th><th scope="col">Benchmark</th><th scope="col">AN COOL</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Two bitplanes</th><td>7,580 <small>Hemoroids</small></td><td>8,624</td></tr>
+          <tr><th scope="row">One bitplane<br>Single dots</th><td>8,820–8,850 <small>p01</small></td><td>9,240</td></tr>
+          <tr><th scope="row">One bitplane<br>Grouped dots</th><td>25,760 <small>Hemoroids</small></td><td>58,800</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Tested in Hatari, not on real hardware. The 58,800 dots move in 7,350 groups of eight. We score these separately from single dots.</p>
+      <p>Respect to Leonard, Ayoros and p01.</p>
+    </section>
+    <section id="cloud" class="paper" aria-labelledby="title-cloud">
+      <div class="page chapter with-media">
+        <div>
+          <div class="byline">AN COOL &nbsp;/&nbsp; Endgame</div>
+          <h2 id="title-cloud">THE CLOUD</h2>
+          <figure>
+            <video controls playsinline preload="none" width="832" height="552" poster="assets/pixels/cloud.webp" src="assets/pixels/cloud.mp4" aria-label="THE CLOUD: the unlimited finale to the dot battle"></video>
+            <figcaption><a href="assets/pixels/cloud.png" aria-label="Full screenshot of THE CLOUD">Full screenshot ↗</a><a href="https://github.com/andersc/atari_st_records_2026/releases/download/pixel-demos-2026/cloud.mp4" download aria-label="Download original THE CLOUD MP4">Original MP4 · 108.0 MiB ↓</a></figcaption>
+          </figure>
+          <a class="download" href="assets/pixels/cloud.st" download aria-label="Download .st disk for THE CLOUD">Download .st disk <span aria-hidden="true">↓</span></a>
+          <p class="disk-note">720 KiB boot disk · Colour monitor</p>
+        </div>
+        <div class="prose">
+          <h3>The unlimited endgame</h3>
+          <p>Remember what happened with <a href="sprites.html#endgame">512 sprites</a>? I couldn’t leave the dots alone either. What if, instead of trying to squeeze in one more dot, we came up with an algorithm that let us keep adding them?</p>
+          <p>Well, we did. 😄 The special algorithm we came up with puts no upper limit on the number of dots in the cloud. So if somebody shows us <strong>200,000 dots</strong>, we can just recompile the demo for <strong>200,001</strong>. And so on… 😉</p>
+          <p>So why stop at <strong>100,000 dots</strong> in the demo and the video? We tried more. It just looked a mess.</p>
+          <a href="https://github.com/andersc/atari_st_records_2026/releases/tag/pixel-demos-2026">All three disks and original videos on GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+    <footer class="page closing"><a href="./">← All records</a><a href="#top">Back to top ↑</a><a href="sprites.html">Sprite record →</a></footer>
+  </main>
+</body>
+</html>

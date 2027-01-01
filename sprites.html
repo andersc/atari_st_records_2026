@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05060c">
+  <meta name="description" content="Watch AN COOL’s 360-sprite record under Leonard’s rules, then read how a new category put 512 sprites on a plain Atari 520 ST in 512 KB.">
+  <title>360 and 512 sprites — Atari ST Records 2026</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2305060c'/%3E%3Cpath d='M16 5v22M11 5q0 17-8 21M21 5q0 17 8 21' fill='none' stroke='%23f4f4ff' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=512-button">
+  <script defer src="scene.js"></script>
+</head>
+<body class="sprites" id="top">
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Atari ST Records home"><svg class="fuji" viewBox="0 0 42 38" fill="currentColor" aria-hidden="true"><path d="M18 1h6v36h-6zM10 1h6v9C16 26 11 34 1 37v-7c7-4 9-10 9-20zM32 1h-6v9c0 16 5 24 15 27v-7c-7-4-9-10-9-20z"/></svg><strong>AN COOL</strong> <span>The Carebears</span></a>
+    <nav aria-label="Site">
+      <a href="./">← All records</a>
+      <button class="motion" type="button" aria-label="Pause animation" hidden>
+        <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path class="pause" d="M5 4h3.5v12H5zM11.5 4H15v12h-3.5z"/><path class="play" d="M5 3l12 7-12 7z"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main>
+    <div class="mast">
+      <div class="art" aria-hidden="true"><canvas></canvas></div>
+      <div class="page">
+        <div class="eyebrow">1989 — 2026 &nbsp;/&nbsp; 16×16</div>
+        <h1>Sprite record</h1>
+        <div class="quick">
+          <a class="watch" href="#demo"><span aria-hidden="true">▶</span> Watch 360 sprites</a>
+          <a href="#endgame">512 sprites ↓</a>
+          <a href="#history">Read the history ↓</a>
+        </div>
+      </div>
+    </div>
+    <div class="paper">
+      <nav class="timeline" aria-label="Jump to year">
+        <div class="page">
+        <a href="#y1989">1989</a>
+        <a href="#y1990">1990</a>
+        <a href="#y1991">1991</a>
+        <a href="#y1992">1992/93</a>
+        <a href="#y2000">2000</a>
+        <a href="#y2001">2001</a>
+        <a href="#y2002">2002</a>
+        <a href="#y2004">2004</a>
+        <a href="#y2005">2005</a>
+        <a href="#demo">2026</a>
+        </div>
+      </nav>
+      <div class="page credit">
+        <p>Shamelessly stolen from <a href="http://leonard.oxg.free.fr/record16/record16.html">Leonard / Oxygene ↗</a></p>
+        <p>His words and links below, unchanged. Some old links may no longer work.</p>
+      </div>
+    <article id="history" class="history page" aria-labelledby="original-title">
+        <header class="chapter intro">
+          <div>
+            <h2 id="original-title">ATARI 16*16 Sprite Record History</h2>
+            <a href="http://leonard.oxg.free.fr/record16/othrec16.html">(other screens)</a>
+          </div>
+          <div class="prose">
+            <p>If you're an old ATARI demo coder, you probably know how nice it is to break a world record ! What's a world record ? Simple: take a very simple program (Sprite display, 3d cube, rasters, or anything you like) and try to put as more as possible in a vertical blank, on a fixed hardware. (ATARI ST in our case). Some crew or people were specialist in optimizing, with various technics. I personnaly really enjoy that kind of contest, and even today I search some new technics to break old ATARI records. (It changes from DirectX stuff I code all the day :-)).</p>
+            <p>Recently I find back on my hard disk a new record I broke in may 2001 ! That record was one of the oldest &quot;official&quot; one. So here is the story of the record, and all people trying to beat it ! I hope you'll enjoy ! Of course we beat many records, but I can't do a page on each of them ! :-) So here is the story of the 16*16 2 bitplans sprite record !</p>
+            <p>NOTE: Mega thanks to Phantom to make that page up to date. Thanks to Gnu for informations about Vector record.</p>
+          </div>
+        </header>
+        <section id="y1989" class="chapter">
+          <div class="prose">
+            <h3>1989: The beginning (134, Nick &amp; AnCool/The Carebears)</h3>
+            <p>1989 is a very good year for ATARI demo. In the same year came three of the best demos ever: The Union-Demo, the Cuddly demos and the Sowatt demo. The picture on the right show you the first 16*16 sprite record. It was done by The Carebears. The record consist of displaying 16*16, 2 bitplans, non masked sprites. Please notice there is a grey background. (that's important for the next).</p>
+            <p>Record was here: the world famous crew &quot;TheCarebars&quot; saying &quot;You can't beat this&quot;, a nice and very pure screen, some energic MadMax music (the famous S.O.S tune !). When I first saw that screen I don't know anyhting in assembly programming but I was impressed by the design of the screen. (&quot;Nothing else than technic&quot;). No scroller, no gfx, only technical code ! They managed to display 131 sprites with a MadMax tune. (134 without music)</p>
+            <p><a href="http://leonard.oxg.free.fr/record16/spr_sowhat.gif">See the sprite quality.</a></p>
+          </div>
+          <aside class="plate">
+            <div class="count">134</div>
+            <span class="matrix" style="--rows: 6; --extra: 14" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/sowhat.gif" aria-label="Original screen 1, 1989">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section class="chapter">
+          <div class="prose">
+            <h3>1989: French people strike back ! (136, Ziggy Stardust/Overlanders)</h3>
+            <p>End of the year: The french crew Overlanders brings a totally brainblasting demo called &quot;The Delirious Demo 2&quot;. This mega demo contains some of the best screens written by one of the best ATARI french coder: Ziggy Stardust. As he writes almost all the demo, he try to beat the famous record too. As always, Ziggy has another approach: his technic is totally different from the others and he displays 136 balls instead of 134 ! (132 with music and vu-meter). For the first record breaking, things were a little tricky. If you look at the Ziggy Sprite, you'll see it's very nice, but 16*14 sprites ! You probably say 2 pixels is not important, but YES it is for a record ! This is not a &quot;broken record&quot;, but nice try anyway ! People know it's possible to beat TCB, so let's see the big adventure !</p>
+            <p><a href="http://leonard.oxg.free.fr/record16/spr_del2.gif">See the sprite quality.</a></p>
+          </div>
+          <aside class="plate">
+            <div class="count">136</div>
+            <span class="matrix" style="--rows: 6; --extra: 16" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/del2.gif" aria-label="Original screen 2, 1989">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section id="y1990" class="chapter">
+          <div class="prose">
+            <h3>1990: Swedish revenge (143, Alias Sture/Ghost)</h3>
+            <p>1990: Great demo from great swedish guy: The Overdrive demo by Phalanx. This is the real &quot;TCB record break&quot;. Their sprite was a little more complex (but not really nicer :-)). Please note they add a scroll-text. A 16 pixels vertical scroller (for speed). They managed to display 143 sprites without music and scroller.</p>
+            <p>(Please note that sprite is 15*16 pixels, so it's a bit cheated)</p>
+            <p><a href="http://leonard.oxg.free.fr/record16/spr_overd.gif">See the sprite quality.</a></p>
+          </div>
+          <aside class="plate">
+            <div class="count">143</div>
+            <span class="matrix" style="--rows: 7; --extra: 3" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/overdri.gif" aria-label="Original screen 3, 1990">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section id="y1991" class="chapter">
+          <div class="prose">
+            <h3>1991: Alone coder (148, Il Profesore/Istari )</h3>
+            <p>1991: A very rare record, coz I never seen it at that period. (I discover it in 2002, thanks to Anders Eriksson for the news). The author manage to display 148 sprites (142 with music, vu-meter and scrolltext). The sprite is really 16*16 pixels, but it's almost one bitplan. The technic is quite inovative. Great code but bad colors.. :-)</p>
+            <p>That screen was spread with a Soundtracker called &quot;Digicomposer&quot;.</p>
+            <p><a href="http://leonard.oxg.free.fr/record16/spr_profesor.gif">See the sprite quality.</a></p>
+          </div>
+          <aside class="plate">
+            <div class="count">148</div>
+            <span class="matrix" style="--rows: 7; --extra: 8" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/profesor.gif" aria-label="Original screen 4, 1991">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section class="chapter">
+          <div class="prose">
+            <h3>1991: Oxygene first attempt (206, Leonard/OXYGENE)</h3>
+            <p>1991: In our second megademo (The O-Demo), I decide to beat the record when I find a new clearing technic, first introduced by the famous french crew Equinox. This technic really looks like some old PC mode-X technic. It allow you to fastly clear a screen in two bitplans using MOVEM. The only drawback is that it uses all the bitplans, so you can't have a backgound anymore. I put 206 sprites, with music ! Record were really splashed ! (206 instead of 143 !).</p>
+            <p>Even if the record were explosed, I was not satisfied because in a way, it was not the original record. (there was no bitmap background).</p>
+            <p><a href="http://leonard.oxg.free.fr/record16/spr_odemo.gif">See the sprite quality.</a></p>
+          </div>
+          <aside class="plate">
+            <div class="count">206</div>
+            <span class="matrix" style="--rows: 10; --extra: 6" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/odemo.gif" aria-label="Original screen 5, 1991">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section id="y1992" class="chapter">
+          <div class="prose">
+            <h3>-NEW- 1992 or 1993: Sector One (270, Pulstar/Sector One)</h3>
+            <p>July 2014: Evil/DHS just send me that old record from Sector One. I never saw that demo. We think it's from 1992 or 1993. It features impressive 270 sprites! I looked into the code and it's almost the same code as O-Demo record: MOVEM.L clearing technic, and each sprite displayed in two parts. There is some improvement anyway: 4 of the 16 shift used a unrolled display loop. Add a smaller screen to clear and you get that cool record!</p>
+            <p>You can <a href="http://leonard.oxg.free.fr/record16/sct1_270.msa">download the disk here</a> (52Kb) !!</p>
+            <p><a href="http://leonard.oxg.free.fr/record16/sct1_270_small.png">See the sprite quality.</a></p>
+          </div>
+          <aside class="plate">
+            <div class="count">270</div>
+            <span class="matrix" style="--rows: 13; --extra: 10" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/sct1_270_001_SC1425.png" aria-label="Original screen 6, 1992">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section id="y2000" class="chapter">
+          <div class="prose">
+            <h3>2000: Back to roots ! (165, Leonard/OXYGENE)</h3>
+            <p>2000: We ar eplanning to go to the ST-NICCC, ten years later ! We had to prepare some nice stuff to bring there: First, we made a 3d demo and we won the first place of the demo competition ! Second, I made a special version of the Nostalgic Demo. That version contains a new screen: The classic 16*16 sprite world record ! In my last attempt I had cheated by removing the background. But this time, back to roots !! Look at the screen on the right ! this is *the* original TCB screen ! I choose the classical MadMax SOS tune too ! So here is a real record break: 165 sprites WITH music, and WITH a nice one pixel scroller !! Please note I use *exactly* the same sprite as TCB, so I can't cheat on the bitmap. I manage to obtain that speed by writing a new generated code in C++ and optimize it to the max by hand ! :-)</p>
+            <p><a href="http://leonard.oxg.free.fr/record16/spr_sowhat.gif">See the sprite quality.</a></p>
+          </div>
+          <aside class="plate">
+            <div class="count">165</div>
+            <span class="matrix" style="--rows: 8; --extra: 5" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/nostalgic.gif" aria-label="Original screen 7, 2000">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section id="y2001" class="chapter">
+          <div class="prose">
+            <h3>2001: Optimize night and day... (197, Leonard/OXYGENE)</h3>
+            <p>2001: After writing some DirectX 3d stuff for my job, and some sound synthesys at home, I like to write some ATARI code when I have some spare time. I decide to include ALL optimizing technics I know, and write the fastest code of my life to defnitly break that classical record ! I know there is no people trying to beat it at that time but that's just for fun. I take my last record back (165) and add a new clearing technic I call the &quot;Mosaic technic&quot;. I pre-compute a 16*16 mosaic bit-field. That bit-field contains spatial information about area to clear during a frame. When I write that new technic (I think never used in an ATARI demo), I saw the CPU time was really moving, depending of the frame. Generally, when you have a no-constant CPU load, you can use the &quot;multi-screen&quot; technic. That technic was first used by the great &quot;Mega Tridi&quot; screen by Ziggy Stardust. I fastly add that technic and reach the incredible number of... 197 sprites !!! I was really happy to get that record !!</p>
+            <p>You can <a href="http://leonard.oxg.free.fr/record16/record16.zip">download the disk here</a> (20Kb) !!</p>
+            <p><a href="http://leonard.oxg.free.fr/record16/spr_leonard.gif">See the sprite quality.</a></p>
+          </div>
+          <aside class="plate">
+            <div class="count">197</div>
+            <span class="matrix" style="--rows: 9; --extra: 17" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/leonard.gif" aria-label="Original screen 8, 2001">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section id="y2002" class="chapter">
+          <div class="prose">
+            <h3>2002: Optimize to death... (212, Leonard/OXYGENE)</h3>
+            <p>2002: After having some new ideas since long time I finally decide to code it ! The main code consists of a big data builder written on PC, using a lot of sort routines and generated code. Here is the result: 212 16*16 pixels sprites, running on a 1Mb STFM machine. You simply *CANT* beat this !!</p>
+            <p>You can <a href="http://leonard.oxg.free.fr/record16/rec16b.zip">download the disk here</a> (225Kb) !!</p>
+            <p><a href="http://leonard.oxg.free.fr/record16/spr_leonard.gif">See the sprite quality.</a></p>
+            <p>*WARNING* : If you want to test it on real ATARI hardware, don't forget the disk image is double sided !! (2 sides, 23tracks, 10 sectors)</p>
+          </div>
+          <aside class="plate">
+            <div class="count">212</div>
+            <span class="matrix" style="--rows: 10; --extra: 12" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/rec16b.gif" aria-label="Original screen 9, 2002">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section class="chapter">
+          <div class="prose">
+            <h3>2002: Definitive revenge ! (220 on half meg and 271 on 1Mb, Leonard/OXYGENE)</h3>
+            <p>2002: After some computations, I change my databuilder in order to include a new technology :-) ! As many people complain about my own &quot;rules&quot; for the record (cf. 1Mb machine), this demo disk contains two world records: 520-STF and 1040-STF version. You can see both one if you have a 1040 by pressing ESC key during the boot fade. Believe me or not there is a *lot* of code and ideas to get such a number of sprites :) I hope it definitively pays homage to The Carebears !</p>
+            <p>Thanks to Heinz Rudolf (Cyclone/XTroll) for nice ICQ speaks and ideas about sprite record (and especially the idea of putting both records together on the same disk).</p>
+            <p>You can <a href="http://leonard.oxg.free.fr/record16/rec16c.zip">download that beauty here</a> !! ( 538 Kb )</p>
+            <p><a href="http://leonard.oxg.free.fr/record16/spr_leonard.gif">See the sprite quality.</a></p>
+            <p>NEW: Now work on ST,STE,MegaST,TT and FALCON ! (Thanks to Cyclone/XTroll for heavy help on debugging all these machines !)</p>
+          </div>
+          <aside class="plate">
+            <div class="count pair">220 / 271</div>
+            <span class="matrix" style="--rows: 11; --extra: 0" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/rec16c.gif" aria-label="Original screen 10, 2002">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section id="y2004" class="chapter">
+          <div class="prose">
+            <h3>2004: Funny contest (???  by Leonard )</h3>
+            <p>October 2004: Back with this funny contest. Rules are simple : break my password or break my previous record to discover my new explosive record on a 512 Ko ATARI STf.</p>
+            <p>You can <a href="http://leonard.oxg.free.fr/record16/rec16d.zip">download the disk here</a> !! ( 312 Kb )</p>
+          </div>
+          <aside class="plate">
+            <div class="count">???</div>
+
+            <a href="http://leonard.oxg.free.fr/record16/rec16d%21.gif" aria-label="Original screen 11, 2004">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section class="chapter">
+          <div class="prose">
+            <h3>2004: Contest (221  by Phantom )</h3>
+            <p>November 2004 : After some tries, Phantom has beaten my previous 220 sprites record with 221 sprites.</p>
+            <p>The curve is exactly the same I used for my 220 sprites record. To this point, as the curve is a decisive element in breaking record, I decided to publish the sine curve function I use. That could be the reference.</p>
+            <p>You can <a href="http://files.dhs.nu/files_demo/16x16-221.zip">download the disk here !!</a> ( 189 Kb )</p>
+          </div>
+          <aside class="plate">
+            <div class="count">221</div>
+            <span class="matrix" style="--rows: 11; --extra: 1" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/Phantom1.gif" aria-label="Original screen 12, 2004">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section class="chapter">
+          <div class="prose">
+            <h3>2004: Contest (238  by Gunstick/ULM )</h3>
+            <p>November 2004 : Gunstick finally published his record. The number of balls is exploded compared to the preceding record, with 18 more.</p>
+            <p>Gunstick includes a really cool characteristic to this screen, namely, a revolutionary scroll text based on a color pallet cycling. Technical code that permit him to write a long text. Congratulations !</p>
+            <p>This demo has been released since a few time, but forum was down, so this screen is coming a bit late, anyway my previous record is beaten twice : I have to reveal my password.</p>
+            <p>You can <a href="http://pacidemo.planet-d.net/atarilegend/SPRT238.ZIP">download the disk here</a> !! ( 194 Kb )</p>
+          </div>
+          <aside class="plate">
+            <div class="count">238</div>
+            <span class="matrix" style="--rows: 11; --extra: 18" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/Gunstick.gif" aria-label="Original screen 13, 2004">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section class="chapter">
+          <div class="prose">
+            <h3>2004: Contest is over (268 by Leonard/OXYGENE)</h3>
+            <p>November 2004: My previous record (220 sprites) is beaten !!!</p>
+            <p>Here is the password to view the new record, type :</p>
+            <p>LEONARD REALLY LOVES RC4</p>
+            <p>And you will discover the new explosive record (48 more balls than my previous version and 30 more balls than Gunstick)</p>
+            <p>This record is mythic because it displays twice more sprites than the initial screen of TCB.</p>
+            <p>Lot of work on PC-Builder (that represents the greatest part of the background work) and on ST code optimizations (tower code for displaying and deleting)</p>
+            <p>You can <a href="http://leonard.oxg.free.fr/record16/rec16d.zip">download the disk here</a> !! ( 312 Kb )</p>
+          </div>
+          <aside class="plate">
+            <div class="count">268</div>
+            <span class="matrix" style="--rows: 13; --extra: 8" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/rec16d.gif" aria-label="Original screen 14, 2004">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section id="y2005" class="chapter">
+          <div class="prose">
+            <h3>2005: Contest is still going on  (269 by SOTE)</h3>
+            <p>February 2005: Coming from the north of Europe, Scum Of The Earth strikes with a true innovating code. &quot;Or&quot; display code is optimized to the extreme and deleting code is improved thanks to MOVE.L usage in &quot;Move&quot; display. Result is 269 balls fitting in relatively few ST memory. Marvellous ! Contest just keeps on going forward !</p>
+            <p>You can <a href="http://files.dhs.nu/files_demo/soterec.zip">download the disk here</a> !! ( 259 Kb )</p>
+          </div>
+          <aside class="plate">
+            <div class="count">269</div>
+            <span class="matrix" style="--rows: 13; --extra: 9" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/269_SOTE.gif" aria-label="Original screen 15, 2005">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section class="chapter">
+          <div class="prose">
+            <h3>2005: Contest (270 by Phantom)</h3>
+            <p>The 6th of march 2005: Phantom is coming back in the race with a new record. No real innovation in the code, but background PC-builder is improved and makes it possible to gain a small ball.</p>
+            <p>You can <a href="http://files.dhs.nu/files_demo/spr270.zip">download the disk here</a> !! ( 300 Kb )</p>
+          </div>
+          <aside class="plate">
+            <div class="count">270</div>
+            <span class="matrix" style="--rows: 13; --extra: 10" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/270_Pht.gif" aria-label="Original screen 16, 2005">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section class="chapter">
+          <div class="prose">
+            <h3>2005: Contest (271 by Phantom)</h3>
+            <p>The 8th of march 2005: 2 days after the 270 sprites screen the 271 sprites. Was there a forgotten ball ? No, in fact the display code is a bit different, that frees a little more CPU time. Please note a general design lift...</p>
+            <p>You can <a href="http://files.dhs.nu/files_demo/spr271.zip">download the disk here</a> or <a href="http://phtpht.free.fr/SPR271B.zip">here</a> !! ( 317 Kb )</p>
+          </div>
+          <aside class="plate">
+            <div class="count">271</div>
+            <span class="matrix" style="--rows: 13; --extra: 11" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/271_Pht.gif" aria-label="Original screen 17, 2005">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section class="chapter">
+          <div class="prose">
+            <h3>2005: Contest (280 by Phantom)</h3>
+            <p>The 10th of march 2005: Phantom can not be stopped! Well, for the moment ...</p>
+            <p>Based on Scum Of The Earth approach and combined with new optimizations, it is now possible to obtain a clear improvement : 9 more balls !</p>
+            <p>Displaying even more balls (at least 5) can be done but the 512 KB limit is a true trouble.</p>
+            <p>You can <a href="http://phtpht.free.fr/SPR280.zip">download the disk here</a> !! ( 317 Kb )</p>
+          </div>
+          <aside class="plate">
+            <div class="count">280</div>
+            <span class="matrix" style="--rows: 14; --extra: 0" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/280_Pht.gif" aria-label="Original screen 18, 2005">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+        <section class="chapter">
+          <div class="prose">
+            <h3>2005: 312 sprites blast (312 by Leonard)</h3>
+            <p>The 17th of march 2005: After weeks of thinking, motivated by great records of SOTE and Phantom, the mythic &quot;300&quot; sprites limit is broken ! Here is 312 sprites ! You can get technical details on <a href="http://www.atari-forum.com/viewtopic.php?t=5874&amp;postdays=0&amp;postorder=asc&amp;start=15">ATARI Forum in that thread.</a></p>
+            <p>You can <a href="http://leonard.oxg.free.fr/record16/rec16e.msa">download a new 9 sectors disk here</a> !! (easyer to write on floppy to test on real hardware. Of course works on emulator) ( 334 Kb )</p>
+          </div>
+          <aside class="plate">
+            <div class="count">312</div>
+            <span class="matrix" style="--rows: 15; --extra: 12" aria-hidden="true"></span>
+            <a href="http://leonard.oxg.free.fr/record16/spr312.gif" aria-label="Original screen 19, 2005">Original screen <span aria-hidden="true">↗</span></a>
+          </aside>
+        </section>
+      </article>
+    </div>
+    <section id="demo" aria-labelledby="demo-title">
+      <div class="page release">
+        <div class="info">
+          <div class="eyebrow">2026 &nbsp;/&nbsp; AN COOL</div>
+          <h2 id="demo-title">360 sprites</h2>
+          <p>In 1989, Nick and I put 134 sprites on screen with The Carebears. In March 2005, Leonard of Oxygene hit 312. I couldn’t leave it there.</p>
+          <p>Here’s my answer: 360 sprites, 16×16 pixels each, at 50 frames a second on a 512K Atari 520 STF. With music and two scrollers.</p>
+          <p><a class="story-link" href="#story">How did we break a 20-year-old record?&nbsp;<span aria-hidden="true">↓</span></a></p>
+          <a class="download" href="assets/360sprites.st" download>Download .st disk <span aria-hidden="true">↓</span></a>
+          <p class="note">720 KiB boot disk · PAL colour<br>Tested in Hatari, not on real hardware.</p>
+          <a class="pouet" href="https://www.pouet.net/prod.php?which=107690">360 Sprites on Pouët ↗</a>
+        </div>
+        <figure>
+          <video controls playsinline preload="none" width="1664" height="1104" poster="assets/screenshot.png" src="assets/360sprites.mp4" aria-label="AN COOL’s 360 sprites in Hatari, with chip music and scrolling text"></video>
+          <figcaption><a href="assets/screenshot.png">Full screenshot ↗</a><a href="assets/360sprites.mp4" download>Download MP4 · 22.1 MiB ↓</a></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="endgame" class="paper" aria-labelledby="endgame-title">
+      <div class="page chapter intro with-media">
+        <div>
+          <p class="byline">AN COOL / New category</p>
+          <h2 id="endgame-title">512 sprites — This is the endgame&nbsp;😄</h2>
+          <figure>
+            <video controls playsinline preload="none" width="1664" height="1104" poster="assets/512sprites.png" src="assets/512sprites.mp4" aria-label="512 sprites: the loader and blue balls over the grey TCB boxes, with music by Mad Max"></video>
+            <figcaption><a href="assets/512sprites.png" aria-label="Full screenshot of 512 sprites">Full screenshot ↗</a><a href="assets/512sprites.mp4" download aria-label="Download 512 sprites MP4, 33.0 MiB">Download MP4 · 33.0 MiB ↓</a></figcaption>
+          </figure>
+          <a class="download" href="assets/512sprites.st" download aria-label="Download .st disk for 512 sprites">Download .st disk <span aria-hidden="true">↓</span></a>
+          <p class="disk-note">720 KiB boot disk · Tested in Hatari</p>
+        </div>
+        <div class="prose">
+          <p>512 sprites. On a plain Atari 520 ST. In 512 KB. Of course it had to be 512.</p>
+          <p>It started when Janek of Overlanders asked me how many sprites I could do if I threw out both scrollers and the colour changes from my 360 demo. Dangerous question. I couldn’t let it go.</p>
+          <p>Now for the honest bit, because it’s all smoke and mirrors. 😉 The balls follow the same curve as in the 360 demo, but they sit closer together than Leonard’s rules allow, and there’s no scroller. <strong>360 is still the record under Leonard’s rules. 512 is a new category.</strong></p>
+          <p>We’d opened Pandora’s box with 360. I knew it wouldn’t be long before somebody tried moving the balls closer together. I was far too curious to wait and see what number they came up with. :-)</p>
+          <p>I went right back to our first TCB sprite screen from 1989. Same grey TCB boxes in the background, same blue balls, same <cite>S.O.S.</cite> by Mad Max playing.</p>
+          <p>The loader tells the story of how we got from there to here. Back in 1989, Nick and I could do 131 sprites with the music playing. To get to 134 we had to switch it off.</p>
+          <p>This time we left the music on. <strong>512 sprites!!</strong></p>
+        </div>
+      </div>
+    </section>
+    <article id="story" class="paper" aria-labelledby="story-title">
+      <div class="page">
+        <header class="chapter intro">
+          <div>
+            <p class="byline">AN COOL / The Carebears</p>
+            <h2 id="story-title">How did we break a 20-year-old record?</h2>
+          </div>
+          <div class="prose">
+            <p>A few years ago I came across Leonard’s sprite record. I’d hardly looked at a demo in 20 years. Nick and I had managed 134 sprites back in 1989. Here was Leonard doing 312!</p>
+            <p>I was very impressed. My next thought, of course, was that it should be fairly easy to beat him using brute force.</p>
+            <p>Funny how easy these things are before you try them. :-)</p>
+            <p>Leonard set that record in March 2005. When I finally beat it over 20 years later, I used AI. To explain why that felt perfectly natural to me, I have to go back to my Atari 800.</p>
+          </div>
+        </header>
+        <section class="chapter">
+          <h3>Those pages full of numbers</h3>
+          <div class="prose">
+            <p>I was about nine when I started using computers. My dad bought an Atari 800 with a BASIC cartridge. He also used to buy computer magazines, mostly from the US. You’d get a few pages of BASIC to type in. Sometimes you’d turn the page and there’d be nothing but rows and rows of numbers.</p>
+            <p>Those were the ones I liked best. They nearly always did the most impressive things. I had absolutely no idea I was typing machine code into my Atari.</p>
+            <p>Later, as I learnt more about programming, there was really only one way to get the performance I wanted out of the hardware. You wrote in assembly. We had assemblers, of course. As for the editors, well, you could enter text and you could delete it. That was about it.</p>
+            <p>Then along came integrated development environments with proper editors and debuggers. The languages we used took us further and further away from the instructions the processor actually executed. These days, with modern CPUs executing instructions out of order, I certainly wouldn’t fancy my chances of beating a good compiler by writing a large program entirely in assembly.</p>
+          </div>
+        </section>
+        <section class="chapter">
+          <h3>What makes a program authentic?</h3>
+          <div class="prose">
+            <p>I can understand why AI took so many people by surprise. Suddenly you could ask a computer to write a story or draw a picture. In my code editor it crept up on me. First the editor finished a name for me, then a line. With AI it started finishing entire methods. Now I can describe what I want and have it write the code.</p>
+            <p>And yes, I’ve had my share of “WOW!” moments as well.</p>
+            <p>So where do you draw the line? Is my program more authentic if I write the assembly code by hand? Is C more authentic than C++? If a debugger helps me find a bug in five minutes instead of ten, what was so authentic about those other five minutes?</p>
+            <p>For me, AI is another step away from the hardware. If it can work out whether to pass a pointer or copy the data, I’m quite happy to let it. I’d rather spend my time figuring out an algorithm I can’t get it to come up with yet. As it gets better, I’ll move up another level.</p>
+            <p>Which is quite funny, considering what I wanted to do next was count clock cycles on a 68000.</p>
+          </div>
+        </section>
+        <section class="chapter">
+          <h3>256 cores, 48 hours and no record</h3>
+          <div class="prose">
+            <p>Anyway, back to those 312 sprites. For a few years my brilliant brute-force idea stayed just that, an idea. In the summer of 2026 I had some spare time, so I learnt how to set up an Atari ST development environment on a 256-core x86-64 PC.</p>
+            <p>I built tools to generate images and count the clock cycles the Motorola 68000 would need to execute the assembly instructions. That way I could see both what a frame looked like and what it would cost the ST to draw it.</p>
+            <p>The PC could take all day to work out how to do it. The 512K Atari 520 STF still had to put a new frame on the screen every 20 milliseconds.</p>
+            <p>I put the whole thing in a brute-force loop. After 48 hours I gave up.</p>
+            <p>I hadn’t beaten Leonard, but I’d generated an enormous amount of data.</p>
+          </div>
+        </section>
+        <section class="chapter">
+          <h3>What do we try next?</h3>
+          <div class="prose">
+            <p>When I had some time again over Christmas, I went back to that data. Say you’ve found a way to save a few cycles drawing one frame. Great! What happens to the next frame? And the one after that? I needed a whole sequence that kept up with the display and followed the rules of the contest.</p>
+            <p>I built more tools to inspect the frames, compare the results and count cycles. This time I put a large language model (LLM) in the loop so we could decide what to try next as we went along.</p>
+            <p>When I was nine I couldn’t wait to type in the last number on the page and see what my Atari 800 would do. I was just as curious about this new setup. If I fed it enough data I could trust and gave it my ideas about how to tackle the problem, could we come up with an approach I hadn’t thought of? And could we actually make it work on the ST?</p>
+            <p>I’d take an idea and have the LLM use my tools to try out variations on it. The images and cycle counts went straight back into the loop. Had we really saved those cycles or had we just moved the problem to the next frame? I could see the answer, rethink my approach and try something different straight away.</p>
+            <p>That tight feedback loop made all the difference. With the data from the summer and what we learnt from each new test, we worked out how to draw the whole sequence within the 20 milliseconds we had for each frame.</p>
+            <p><strong>360 sprites at 50 frames a second.</strong> With music and two scrollers.</p>
+            <p>I plan to release the tools as a Model Context Protocol (MCP) server. In its current state I doubt anyone but me could make much sense of the setup. I’ve got some tidying up to do first.</p>
+          </div>
+        </section>
+        <section class="chapter" id="what-happens-now">
+          <h3>What happens now?</h3>
+          <div class="prose">
+            <p>Now that the demos are out, I expect people will take the binaries apart and try different AI models to see if they can beat our records.</p>
+            <p>Can you get more on the screen? Of course you can. Change the sine pattern a little and you can make life easier for the 68000. Or take one of those blue balls. If you skip drawing part of it for one frame, would you notice? With a few hundred of them flying about at 50 frames a second, I doubt I would.</p>
+            <p>So I expect we’ll hear all sorts of claims about who’s beaten what.</p>
+            <p>I had a lot of fun with this for a few days. I don’t fancy spending the next year pitting my AI agents against somebody else’s to see how far we can distort the picture before anyone notices. I’ve got other things I want to do.</p>
+            <p>So I’ll leave this page as a snapshot of where we were at the end of 2026.</p>
+            <p><strong>What happens in 2027 and beyond is for somebody else to tell.</strong></p>
+            <a href="#demo">Back to the 360-sprite demo ↑</a>
+          </div>
+        </section>
+      </div>
+    </article>
+    <footer class="page closing"><a href="./">← All records</a><a href="#top">Back to top ↑</a><a class="github" href="https://github.com/andersc/atari_st_records_2026">GitHub <span aria-hidden="true">↗</span></a></footer>
+  </main>
+</body>
+</html>

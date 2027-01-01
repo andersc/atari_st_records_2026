@@ -1,0 +1,223 @@
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --space: #05060c;
+  --white: #f7f8ff;
+  --fog: #a4acbf;
+  --accent: #89caff;
+  --ink: #142037;
+  --link: #164db5;
+  --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --gutter: clamp(20px, 5vw, 130px);
+  --bar: clamp(72px, 10.5svh, 116px);
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background: var(--space);
+  color: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+body, h1, h2, h3, figure, p { margin: 0 }
+a { color: inherit; text-underline-offset: .21em; text-decoration-thickness: 1px }
+a:hover { color: var(--accent) }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 6px }
+::selection { color: #fff; background: #654de0 }
+.page { width: min(1120px, 100% - var(--gutter)*2); margin: auto }
+.pixels { --accent: #ff9a8b; --link: #a53530 }
+.topbar, .signature, .closing, .topbar nav, .brand, .quick, .selector, .selector a, .timeline .page, figcaption {
+  display: flex; align-items: center;
+}
+.topbar, .signature, .closing, .timeline .page, figcaption { justify-content: space-between }
+.topbar { height: var(--bar); padding: 0 var(--gutter); position: relative; z-index: 1 }
+.topbar a, .quick a, .selector a, .timeline a, .closing a, .download { text-decoration: none }
+.brand { gap: 12px; color: var(--white) }
+.fuji { width: 36px }
+.brand strong { font-size: 19px; font-weight: 750; letter-spacing: -.055em }
+.brand span, .signature, .eyebrow, .timeline, .byline, caption {
+  font: 500 12px/1.3 var(--mono); letter-spacing: .13em; text-transform: uppercase;
+}
+.brand span { padding-left: 14px; border-left: 1px solid #525564; color: var(--fog); letter-spacing: .1em }
+.topbar nav { gap: 28px; font-size: 15px; font-weight: 500 }
+.github span { font-size: 1.18em }
+.motion {
+  cursor: pointer; color: inherit; background: #ffffff04; border: 1px solid #ffffff48;
+  border-radius: 50%; width: 42px; height: 42px; padding: 11px;
+}
+.motion:hover { background: #ffffff1a; border-color: #fff }
+.motion svg { display: block; width: 100% }
+.motion .play, .motion.stopped .pause { display: none }
+.motion.stopped .play { display: block }
+
+/* The two halves of the wave meet above the record selector. */
+.index {
+  background: radial-gradient(ellipse at 2% 55%, #0c2c564d, transparent 53%),
+              radial-gradient(ellipse at 98% 55%, #54193b42, transparent 53%), var(--space);
+}
+.stage {
+  display: grid; grid-template-rows: auto minmax(160px, 1fr) auto;
+  min-height: calc(100vh - var(--bar)*2); min-height: calc(100svh - var(--bar)*2);
+  padding: clamp(15px, 5svh, 96px) 0 clamp(16px, 6svh, 100px);
+}
+.headline { text-align: center; position: relative; z-index: 1 }
+.eyebrow { color: var(--accent); font-weight: 600; letter-spacing: .17em }
+.headline .eyebrow { color: #bbc2d6; display: flex; align-items: center; justify-content: center; gap: 18px }
+.headline .eyebrow::before, .headline .eyebrow::after { content: ''; width: 42px; height: 1px; background: #667086 }
+h1, .release h2, .results h2 {
+  font-weight: 700; font-size: clamp(48px, min(9.4vw,14svh), 172px);
+  letter-spacing: -.072em; line-height: .96; margin: .17em 0 0; text-wrap: balance;
+}
+.headline h1 { padding-right: .07em }
+.art { position: relative; overflow: hidden; pointer-events: none }
+.art canvas { width: 100%; height: 100%; position: absolute; inset: 0 }
+.stage .art { margin: -4svh 0 }
+.selector { justify-content: center; gap: clamp(12px, 1.8vw, 32px); position: relative }
+.selector a {
+  --tone: #7ac5ff;
+  width: clamp(265px, 23vw, 380px); gap: 16px; padding: 0 clamp(22px, 2vw, 36px);
+  height: clamp(70px, 9.5svh, 94px); font-weight: 550; font-size: clamp(20px, 1.65vw, 26px);
+  letter-spacing: -.035em; background: #0c1421; border-radius: 9px; border: 1px solid #345978;
+  transition: background .2s, border-color .2s;
+}
+.selector .pixel-link { --tone: #ff967e; background: #1b1019; border-color: #713e43 }
+.selector .emblem { width: 29px; color: var(--tone) }
+.selector .arrow { width: 24px; margin-left: auto; transition: transform .24s }
+.selector a:is(:hover, :focus-visible) { background: #172031; color: white; border-color: var(--tone) }
+.selector .pixel-link:is(:hover, :focus-visible) { background: #301b26 }
+.selector a:is(:hover, :focus-visible) .arrow { color: var(--tone); transform: translateX(4px) }
+.signature { padding: 0 var(--gutter); height: var(--bar); color: var(--fog); font-size: 11px; position: relative }
+.signature i {
+  width: 46px; height: 10px; position: absolute; left: 50%; transform: translateX(-50%) skewX(-23deg);
+  background: linear-gradient(90deg, #62e2fc, #628dff, #b785ff, #ff809d, #ffaf71);
+  mask-image: repeating-linear-gradient(90deg, black 0 5px, transparent 5px 8px);
+}
+
+/* Record pages */
+.mast { isolation: isolate; position: relative }
+.mast .art { position: absolute; inset: 0; z-index: -1; mask-image: linear-gradient(90deg, transparent 18%, #0002 32%, black 57%) }
+.mast .page { padding-block: clamp(64px, 8vw, 132px) }
+.mast h1 { font-size: clamp(58px, 7.3vw, 106px); width: fit-content; text-shadow: 0 3px 55px #05060c }
+.quick { gap: 28px; margin-top: 40px; font-size: 16px; font-weight: 500 }
+.watch, .download { display: inline-flex; gap: 12px; align-items: center; color: #05060c; font-weight: 600; font-size: 16px; background: var(--accent); padding: 16px 21px; border-radius: 5px }
+.watch span { font-size: 13px }
+.watch:hover, .download:hover { color: #05060c; background: white }
+.paper { background: #f6f7f9; color: var(--ink); color-scheme: light; --accent: var(--link) }
+.paper a { color: var(--link) }
+.paper a:hover { text-decoration: underline; text-decoration-thickness: 2px }
+.paper .with-media .download { margin-top: 24px; color: var(--link); background: transparent; border: 2px solid var(--link); padding: 12px 18px }
+.paper .with-media .download:is(:hover, :focus-visible) { color: white; background: var(--link); text-decoration: none }
+.paper .with-media .download:focus-visible { outline-color: var(--ink); outline-offset: 4px }
+.with-media > div { min-width: 0 }
+.with-media figure { margin-top: 26px }
+.with-media .disk-note { font-size: 15px; line-height: 1.5; margin-top: 12px }
+@media (min-width: 801px) {
+  .chapter.with-media { grid-template-columns: 45% minmax(0, 1fr); gap: 6% }
+}
+.timeline { position: sticky; z-index: 1; top: 0; background: #f6f7f9; border-bottom: 1px solid #ccd1d9; font-size: 14px; letter-spacing: 0 }
+.timeline a { color: #30394f; padding: 23px 4px }
+.timeline a:last-child { color: var(--link); font-weight: 700 }
+.timeline a:hover { color: var(--link) }
+.history, .chapter { scroll-margin-top: 70px }
+.credit { padding-block: 50px 38px; border-bottom: 2px solid #152038 }
+.credit p:first-child { font-weight: 600; font-size: clamp(21px, 2.45vw, 32px); letter-spacing: -.04em; line-height: 1.15 }
+.credit p+p { color: #4a5467; font-size: 16px; line-height: 1.5; margin-top: .65em }
+.chapter, .release { display: grid; gap: 7%; grid-template-columns: 31% minmax(0, 1fr); padding-block: clamp(40px, 6vw, 82px) }
+.chapter+.chapter { border-top: 1px solid #c7cdd8 }
+.chapter h2, .chapter h3 { font-weight: 650; line-height: 1.09; letter-spacing: -.05em; text-wrap: pretty; overflow-wrap: anywhere }
+.chapter h2 { font-size: clamp(35px, 4vw, 58px) }
+.chapter h3 { font-size: clamp(26px, 2.8vw, 36px); margin-bottom: .85em }
+.intro h2 { font-size: clamp(30px, 3.2vw, 46px); margin-bottom: 16px }
+section.chapter .prose, footer.chapter .prose { grid-area: 1/2 }
+.prose { font: 19px/1.64 Georgia, serif; overflow-wrap: anywhere }
+.prose h3, .battle .prose, .prose > a { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif }
+.prose p+p { margin-top: 1em }
+.plate { justify-self: start; color: #254ea6; display: flex; flex-direction: column; gap: 20px }
+.count { font-size: clamp(62px, 7.5vw, 110px); line-height: .82; font-weight: 650; letter-spacing: -.065em }
+.count.pair { font-size: clamp(36px, 4.1vw, 58px) }
+.matrix { --step: clamp(8px, 1.12vw, 13px); display: block; position: relative; margin-bottom: var(--step); width: calc(20 * var(--step)); height: calc(var(--rows) * var(--step)) }
+.matrix, .matrix::after { background: radial-gradient(circle, currentColor 39%, transparent 46%) 0 0 / var(--step) var(--step) }
+.matrix::after { content: ''; position: absolute; top: 100%; width: calc(var(--extra) * var(--step)); height: var(--step) }
+.plate a, .prose > a { font-size: 16px; font-weight: 500 }
+.byline { color: var(--link); font-weight: 600; margin-bottom: 16px }
+.prose > a { display: inline-block; margin-top: 22px }
+.pixels .quick { flex-wrap: wrap }
+.pixels .with-media { align-items: center }
+#dots7280 .prose { margin-top: 20px }
+#dots7280 figure { margin-top: 0 }
+.battle .prose { line-height: 1.56; letter-spacing: -.013em }
+
+/* Release and scoreboard */
+.release, .results { padding-block: clamp(64px, 9vw, 145px) }
+.release { grid-template-columns: 35% minmax(0, 1fr); gap: 5%; align-items: center }
+.release h2, .results h2 { font-size: clamp(52px, 5.2vw, 74px); margin: 22px 0 32px }
+.release p, .results p { max-width: 39em; font-size: 18px; color: #d3d8e6; line-height: 1.55; margin: 1em 0 }
+.story-link { display: inline-block; color: var(--accent); font-weight: 600; text-wrap: balance }
+.story-link:hover { color: var(--white) }
+.download { margin-top: 12px }
+.download span { font-size: 1.24em }
+p.note { font-size: 15px; color: #acb6cb }
+.pouet, figcaption { font-size: 15px }
+figure { min-width: 0 }
+video { width: 100%; height: auto; display: block; background: black; aspect-ratio: 104/69 }
+figcaption { gap: 12px; flex-wrap: wrap; margin-top: 19px }
+.results table { width: 100%; text-align: left; border-collapse: collapse; margin-block: 54px 25px; font-variant-numeric: tabular-nums }
+.results :is(th,td) { border-bottom: 1px solid #343543; padding: 22px 0; font-size: clamp(16px, 1.8vw, 24px); font-weight: 500; letter-spacing: -.025em }
+.results tr :not(:first-child) { text-align: right }
+.results td:last-child { color: var(--accent); font-size: clamp(28px, 4.5vw, 60px); font-weight: 650; letter-spacing: -.055em }
+.results thead th, caption, td small { color: #b6bed4; font-size: 15px }
+caption { text-align: left; margin-bottom: 20px }
+td small { display: block; margin-top: 4px }
+.closing { padding-block: 34px 46px; border-top: 1px solid #343543; font-size: 15px }
+
+.record-show { display: grid; column-gap: 5%; row-gap: 36px; grid-template-columns: 35% minmax(0, 1fr); align-items: center; margin-bottom: 56px }
+.results h3 { font-size: clamp(29px, 3.2vw, 42px); line-height: 1.12; letter-spacing: -.035em; margin: 0 0 22px }
+
+
+
+
+
+.pixels .quick { flex-wrap: wrap }
+@media (max-width: 800px) {
+  .record-show { grid-template-columns: minmax(0, 1fr) }
+  .brand span { display: none }
+  .mast .page { padding-block: 40px 48px }
+  .mast .art { mask-image: linear-gradient(90deg, transparent, #0002 44%, #000 98%) }
+  .timeline .page { width: 96% }
+  .timeline { font-size: 13px }
+  .chapter, .release { grid-template-columns: minmax(0,1fr); gap: 30px }
+  section.chapter .prose, footer.chapter .prose { grid-area: auto }
+  :is(.plate, .battle section.chapter > div:first-child) { grid-row: 1 }
+  .plate { flex-direction: row; align-items: center; gap: 16px; justify-self: stretch }
+  .plate a { margin-left: auto }
+  .matrix { --step: 5px }
+  .count { font-size: 46px }
+  .count.pair { font-size: 28px }
+  .release p { max-width: none }
+}
+@media (max-width: 620px) {
+  .brand { gap: 7px }
+  .fuji { width: 28px }
+  .brand strong { font-size: 16px }
+  .topbar nav { gap: 16px; font-size: 14px }
+  .eyebrow { font-size: 11px }
+  .headline h1 { font-size: clamp(56px, min(17vw,10svh), 86px); margin-top: 18px; line-height: .94 }
+  .headline span { display: block }
+  .stage { padding-block: 3svh 2svh; grid-template-rows: auto minmax(140px, 1fr) auto }
+  .selector { flex-direction: column; padding-inline: var(--gutter) }
+  .selector a { width: min(100%, 380px); height: 64px; font-size: 19px }
+  .selector .emblem { width: 24px }
+  .signature { letter-spacing: .07em; font-size: 10px }
+  .signature i { width: 30px }
+  .mast .art { mask-image: linear-gradient(transparent 8%, #0004 24%, #000 66%, #0001 82%) }
+  .mast h1 { font-size: clamp(42px, 13.5vw, 76px) }
+  .quick { gap: 16px; margin-top: 150px; flex-wrap: wrap }
+  .quick, .watch { font-size: 14px }
+  .watch { padding: 14px; gap: 9px }
+  .timeline .page { display: grid; grid-template-columns: repeat(5, 1fr); text-align: center }
+  .timeline a { padding: 10px 0; font-size: 12px }
+  .history, .chapter { scroll-margin-top: 75px }
+  .credit { padding-block: 33px }
+  .prose { font-size: 18px }
+  .plate .matrix { display: none }
+  .results :is(th,td) { font-size: 14px }
+  .results td:last-child { font-size: 25px }
+  .closing, .pouet, figcaption { font-size: 13px }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important } }
