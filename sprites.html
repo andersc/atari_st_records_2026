@@ -7,8 +7,9 @@
   <meta name="description" content="Watch AN COOL’s 360-sprite record under Leonard’s rules, then read how a new category put 512 sprites on a plain Atari 520 ST in 512 KB.">
   <title>360 and 512 sprites — Atari ST Records 2026</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2305060c'/%3E%3Cpath d='M16 5v22M11 5q0 17-8 21M21 5q0 17 8 21' fill='none' stroke='%23f4f4ff' stroke-width='3'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=512-button">
+  <link rel="stylesheet" href="styles.css?v=outtakes">
   <script defer src="scene.js"></script>
+  <script defer src="gallery.js"></script>
 </head>
 <body class="sprites" id="top">
   <header class="topbar">
@@ -380,17 +381,21 @@
             <p>Then along came integrated development environments with proper editors and debuggers. The languages we used took us further and further away from the instructions the processor actually executed. These days, with modern CPUs executing instructions out of order, I certainly wouldn’t fancy my chances of beating a good compiler by writing a large program entirely in assembly.</p>
           </div>
         </section>
-        <section class="chapter">
+        <section class="chapter" id="authenticity">
           <h3>What makes a program authentic?</h3>
           <div class="prose">
-            <p>I can understand why AI took so many people by surprise. Suddenly you could ask a computer to write a story or draw a picture. In my code editor it crept up on me. First the editor finished a name for me, then a line. With AI it started finishing entire methods. Now I can describe what I want and have it write the code.</p>
-            <p>And yes, I’ve had my share of “WOW!” moments as well.</p>
+            <p>One thing I got used to very quickly was having the editor finish things for me. I’d type the first few letters of a function and up popped a list of names. I’d pick one, type an opening bracket and there were the parameters, in the right order. No need to go looking them up.</p>
+            <p>None of that needed AI. But it’s quite easy to see how AI crept into my working day. Instead of picking a name from a list, I was pressing Tab to accept the rest of a line. Then I’d start writing a routine and the editor would suggest the whole thing.</p>
+            <p>I can understand why being able to ask a computer to write a story or draw a picture took so many people by surprise. For me it was a more gradual change, although I certainly had my share of “WOW!” moments as well.</p>
             <p>So where do you draw the line? Is my program more authentic if I write the assembly code by hand? Is C more authentic than C++? If a debugger helps me find a bug in five minutes instead of ten, what was so authentic about those other five minutes?</p>
-            <p>For me, AI is another step away from the hardware. If it can work out whether to pass a pointer or copy the data, I’m quite happy to let it. I’d rather spend my time figuring out an algorithm I can’t get it to come up with yet. As it gets better, I’ll move up another level.</p>
-            <p>Which is quite funny, considering what I wanted to do next was count clock cycles on a 68000.</p>
+            <p>For me, AI is another step away from the hardware. If it can work out whether to pass a pointer or copy the data, I’m quite happy to let it. As it gets better, I’ll move up another level.</p>
+            <p>But here’s what I really like about it. Say I’ve got two ideas. I’m fairly sure the first one will work. The other one is a bit far-fetched and it’ll take me all weekend just to find out whether there’s anything in it.</p>
+            <p>It’s usually the second one I’m most curious about. And it’s the one I’d probably never have got round to trying.</p>
+            <p>I don’t see AI as an inventor. I still have to come up with the idea. But once I’ve got one, AI is a tremendous help. I can explain what I have in mind, get it to help me build a working version and try out all sorts of variations. Quite often, seeing <em>why</em> one of them didn’t work gives me my next idea.</p>
+            <p>And after all those years of moving further and further away from the hardware, what did I want to do with all this help? Count clock cycles on a 68000. :-)</p>
           </div>
         </section>
-        <section class="chapter">
+        <section class="chapter" id="brute-force">
           <h3>256 cores, 48 hours and no record</h3>
           <div class="prose">
             <p>Anyway, back to those 312 sprites. For a few years my brilliant brute-force idea stayed just that, an idea. In the summer of 2026 I had some spare time, so I learnt how to set up an Atari ST development environment on a 256-core x86-64 PC.</p>
@@ -398,18 +403,51 @@
             <p>The PC could take all day to work out how to do it. The 512K Atari 520 STF still had to put a new frame on the screen every 20 milliseconds.</p>
             <p>I put the whole thing in a brute-force loop. After 48 hours I gave up.</p>
             <p>I hadn’t beaten Leonard, but I’d generated an enormous amount of data.</p>
+            <p id="outtakes">As I brute-forced my way through all those variations in June 2026, some of the results were rather… <em>interesting.</em> ;-) Here are a few, in no particular order.</p>
           </div>
+          <figure class="outtakes" data-gallery="Sprite outtakes from June 2026">
+            <figcaption class="gallery-label"><span class="byline">Sprite outtakes</span> <span>Select to enlarge</span></figcaption>
+            <div class="outtake-grid">
+              <a href="assets/bruteforce/try4.png"><img src="assets/bruteforce/try4.png" width="640" height="400" loading="lazy" alt="Blue balls merge into bright cyan loops across the green AN COOL logo."></a>
+              <a href="assets/bruteforce/try1.png"><img src="assets/bruteforce/try1.png" width="640" height="480" loading="lazy" alt="Columns of overlapping blue balls taper to a point below the logo."></a>
+              <a href="assets/bruteforce/try3.png"><img src="assets/bruteforce/try3.png" width="640" height="480" loading="lazy" alt="Dark blue trails criss-cross the logo in a tangle of jagged diagonals."></a>
+              <a href="assets/bruteforce/try5.png"><img src="assets/bruteforce/try5.png" width="640" height="480" loading="lazy" alt="Widely spaced blue balls arch over the logo and curl down to the left."></a>
+              <a href="assets/bruteforce/try2.png"><img src="assets/bruteforce/try2.png" width="640" height="480" loading="lazy" alt="Broken strings of blue balls form tall loops in front of the green letters."></a>
+            </div>
+          </figure>
+          <dialog class="picture-viewer" aria-label="Story pictures">
+            <div aria-live="polite"></div>
+            <form method="dialog">
+              <button type="button" data-step="-1" aria-label="Previous picture">←</button>
+              <button autofocus>Close</button>
+              <button type="button" data-step="1" aria-label="Next picture">→</button>
+            </form>
+          </dialog>
         </section>
-        <section class="chapter">
+        <section class="chapter" id="feedback-loop">
           <h3>What do we try next?</h3>
           <div class="prose">
             <p>When I had some time again over Christmas, I went back to that data. Say you’ve found a way to save a few cycles drawing one frame. Great! What happens to the next frame? And the one after that? I needed a whole sequence that kept up with the display and followed the rules of the contest.</p>
-            <p>I built more tools to inspect the frames, compare the results and count cycles. This time I put a large language model (LLM) in the loop so we could decide what to try next as we went along.</p>
-            <p>When I was nine I couldn’t wait to type in the last number on the page and see what my Atari 800 would do. I was just as curious about this new setup. If I fed it enough data I could trust and gave it my ideas about how to tackle the problem, could we come up with an approach I hadn’t thought of? And could we actually make it work on the ST?</p>
-            <p>I’d take an idea and have the LLM use my tools to try out variations on it. The images and cycle counts went straight back into the loop. Had we really saved those cycles or had we just moved the problem to the next frame? I could see the answer, rethink my approach and try something different straight away.</p>
+            <p>I built more tools to inspect the frames, compare the results and count cycles. This time I put a large language model (LLM) in the loop.</p>
+            <p>When I was nine I couldn’t wait to type in the last number on the page and see what my Atari 800 would do. I was just as curious about this new setup. With all that data from June, could I take some of my more far-fetched ideas and actually make them work on the ST?</p>
+            <p>In June I’d had to decide up front which variations the PC should try. Now I could look at the results and change my mind. Had we really saved those cycles or had we just moved the problem to the next frame? I’d explain what I wanted to try differently, the AI would help me put it into practice and back came a new set of pictures and timings.</p>
             <p>That tight feedback loop made all the difference. With the data from the summer and what we learnt from each new test, we worked out how to draw the whole sequence within the 20 milliseconds we had for each frame.</p>
             <p><strong>360 sprites at 50 frames a second.</strong> With music and two scrollers.</p>
-            <p>I plan to release the tools as a Model Context Protocol (MCP) server. In its current state I doubt anyone but me could make much sense of the setup. I’ve got some tidying up to do first.</p>
+            <p>My little swarm of AI agents for this demo consisted of exactly two. :-) While one worked on the sprite engine, the other got the music player ready and measured timings. It also made the scrollers and screen effects and wrote a separate program to check the first agent’s work.</p>
+            <p>We used Hatari to emulate the ST. Most of the tests ran from our own scripts. One of the tools we built let the agent working on the engine run its code and see the Atari screen for itself. That’s where the Model Context Protocol (MCP) came in. It gave the agent a way to ask our tools to do things and get the results back.</p>
+            <p>I plan to release the MCP server once I’ve tidied it up. In its current state I doubt anyone but me could make much sense of the setup.</p>
+          </div>
+          <div id="workbench" data-gallery="How we built 360 Sprites">
+            <figure>
+              <figcaption class="gallery-label"><span class="byline">The feedback loop</span> <span>Select to enlarge</span></figcaption>
+              <a href="assets/story/loop.png"><img src="assets/story/loop.png" width="1280" height="960" loading="lazy" alt="Around a wave of 360 sprites, arrows lead from my idea to an experiment, then to measuring, looking and rethinking the idea."></a>
+              <p>At one point we had the logo glowing in time with the music. The demo passed the tests. Then I sat down to watch it. The logo flickered! So out went the glow. :-)</p>
+            </figure>
+            <figure>
+              <figcaption class="gallery-label"><span class="byline">Two agents, one ST</span> <span>Select to enlarge</span></figcaption>
+              <a href="assets/story/workers.png"><img src="assets/story/workers.png" width="1280" height="960" loading="lazy" alt="One agent runs the sprite engine through MCP on the emulated ST. The second builds other parts and checks the result independently."></a>
+              <p>The dotted line shows what else our MCP server can do. It can assemble 68000 code, count cycles and even tell you where the screen beam is while you’re drawing. We didn’t need to call those tools through MCP for this demo.</p>
+            </figure>
           </div>
         </section>
         <section class="chapter" id="what-happens-now">
