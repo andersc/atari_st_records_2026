@@ -150,7 +150,10 @@ section.chapter .prose, footer.chapter .prose { grid-area: 1/2 }
 .gallery-label { margin: 0 0 15px; color: #4a5467; font-size: 13px }
 .gallery-label .byline { margin: 0 }
 .gallery-label::before { content: ''; order: 1; flex: 1; height: 1px; background: #c7cdd8 }
-.gallery-label span:last-child { order: 2 }
+.gallery-label > :last-child { order: 2 }
+.cpu-shot > a { display: block; cursor: zoom-in }
+.cpu-shot img { display: block; width: 100%; height: auto }
+.cpu-shot figcaption { margin: 12px 0 0 }
 [data-gallery] a { min-width: 0; display: grid; place-items: center; background: #000; cursor: zoom-in }
 [data-gallery] img { display: block; width: 100%; height: auto; min-width: 0 }
 [data-gallery] a:is(:hover, :focus-visible) { outline: 3px solid var(--link); outline-offset: 2px }
